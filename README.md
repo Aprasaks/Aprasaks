@@ -1,96 +1,102 @@
+<!-- ROOM:START -->
 <p align="center">
-  <img src="./assets/generated/dechive-record-engine.gif" width="100%" alt="Dechive Record Engine — a pixel skull carries commits into a verification machine" />
+  <img src="./assets/room/night.webp" width="100%" alt="Night in EIDIS's room. The day's verified records are put away." />
+</p>
+<p align="center"><sub><code>KST · NIGHT</code> · Night in EIDIS's room. The day's verified records are put away.</sub></p>
+<!-- ROOM:END -->
+
+<h1 align="center">Demian · 윤강혁</h1>
+
+<p align="center">
+  <a href="https://dechive.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1400&color=3FB950&center=true&vCenter=true&width=640&height=32&lines=I+design+the+systems+work+runs+on.;Then+I+put+AI+to+work+inside+them.;AI+creates+answers.+Humans+verify+them." alt="I design the systems work runs on, and put AI to work inside them." />
+  </a>
 </p>
 
-<h1 align="left">Demian · 윤강혁</h1>
-
-<p align="left">
-  I design the systems work runs on, and put AI to work inside them.
+<p align="center">
+  <a href="https://dechive.dev"><img src="https://img.shields.io/badge/dechive.dev-0d1117?style=for-the-badge&logo=googlechrome&logoColor=3fb950" alt="dechive.dev" /></a>
+  <a href="https://dechive.wiki"><img src="https://img.shields.io/badge/dechive.wiki-0d1117?style=for-the-badge&logo=wikipedia&logoColor=d7ae68" alt="dechive.wiki" /></a>
+  <a href="https://www.instagram.com/dechive.wiki"><img src="https://img.shields.io/badge/@dechive.wiki-0d1117?style=for-the-badge&logo=instagram&logoColor=e8dfc8" alt="Instagram @dechive.wiki" /></a>
+  <a href="mailto:heavenis0113@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=f85149" alt="Email" /></a>
 </p>
 
-> **AI creates answers. Humans verify them.**
+<br />
 
-[Studio](https://studio.dechive.dev) ·
-[Resume](https://studio.dechive.dev/resume) ·
-[Dechive](https://dechive.dev)
+```text
+  CREATE ─────────▶ VERIFY ─────────▶ ARCHIVE
+  AI drafts         a human checks     only what passed
+  the answer        every claim        becomes a record
+```
 
----
+## ◆ Systems in production
 
-## Selected Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Gunsan Table Tennis Association</h3>
+      <sub><code>DIGITAL ADMINISTRATION</code></sub>
+      <p>Member registration, transfers, approvals and document collection, rebuilt as one digital workflow.</p>
+      <ul>
+        <li>Registration split into 6 steps</li>
+        <li>Keeps the required Excel/HWP output, removes the re-typing</li>
+      </ul>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>ExcelJS</code></p>
+      <a href="https://gunsan-table-tennis-association.vercel.app"><b>Live ↗</b></a> ·
+      <a href="https://github.com/Aprasaks/gunsan-table-tennis-association">Repo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · 군산.com</h3>
+      <sub><code>TRAVEL CURATION</code></sub>
+      <p>Not a portal of more places, but routes a first-time visitor can simply follow.</p>
+      <ul>
+        <li>7 course themes, 3–5 core stops each</li>
+        <li>9-step content pipeline, 5-level verification status</li>
+      </ul>
+      <p><code>Next.js</code> <code>TypeScript</code></p>
+      <a href="https://xn--6e0b287a.com"><b>Live ↗</b></a> ·
+      <a href="https://github.com/Aprasaks/gunsan-com">Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · DECHIVE</h3>
+      <sub><code>AI LEARNING · VERIFICATION</code></sub>
+      <p>Learn AI, use it, verify the result, and keep it as knowledge you can reuse.</p>
+      <ul>
+        <li>Understand → Try → Explain → Accumulate</li>
+        <li>Knowledge · Lecture · AI Update · Practice · Books</li>
+      </ul>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Sanity</code> <code>Tailwind</code></p>
+      <a href="https://dechive.dev"><b>Live ↗</b></a> ·
+      <a href="https://github.com/Aprasaks/dechive-site">Repo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Stock Scalping Lab</h3>
+      <sub><code>PAPER TRADING · PRIVATE</code></sub>
+      <p>Can short-term trading decisions be verified with data and logs before AI ever touches real money?</p>
+      <ul>
+        <li>Read-only market data, decision journal, risk harness</li>
+        <li>30 watch runs · 150 snapshots · 0 errors</li>
+      </ul>
+      <p><b>Real orders placed: 0</b></p>
+      <sub>Private repository · verification only</sub>
+    </td>
+  </tr>
+</table>
 
-### 01 · 군산시탁구협회 디지털 행정 시스템
+## ◆ Toolbox
 
-반복되는 회원등록·이적·승인·문서 취합 업무를 하나의 디지털 행정 흐름으로 재설계한 프로젝트입니다.
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,python,postgres,supabase,tailwind,vercel&theme=dark" alt="TypeScript, Next.js, React, Python, PostgreSQL, Supabase, Tailwind, Vercel" />
+</p>
 
-- 기존 회원등록 흐름을 6단계로 분해
-- 회원등록 / 이적 승인 / 문서 생성 / 외부 대회정보 확인을 MVP 핵심 범위로 설정
-- Excel/HWP 최종 제출 형식은 유지하면서 중간 전달·재입력·취합을 줄이는 방향으로 설계
-- Next.js · TypeScript · Supabase · ExcelJS · js-hwp
+<sub>Also: Sanity · Playwright · ExcelJS</sub>
 
-[Repository](https://github.com/Aprasaks/gunsan-table-tennis-association) ·
-[Case Study](https://studio.dechive.dev/work/association-system/) ·
-[Live](https://gunsan-table-tennis-association.vercel.app)
+## ◆ Commit trail
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aprasaks/Aprasaks/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Aprasaks/Aprasaks/output/github-snake.svg" alt="Contribution snake" width="100%" />
+</picture>
 
-### 02 · 군산.com
-
-군산의 장소를 더 많이 보여주는 포털이 아니라, 처음 온 사람이 그대로 따라갈 수 있는 여행 코스와 선택지를 정리하는 지역 여행 큐레이션 프로젝트입니다.
-
-- 코스 중심 제품으로 방향 전환
-- 7개 코스 테마
-- 코스당 3~5개 핵심 정류장 기준
-- 9단계 콘텐츠 제작·검증 프로세스
-- 5단계 정보 검증 상태 설계
-
-[Repository](https://github.com/Aprasaks/gunsan-com) ·
-[Live · 군산.com](https://xn--6e0b287a.com)
-
----
-
-### 03 · DECHIVE
-
-누구나 AI를 쉽게 이해하고 직접 사용해본 뒤, 그 결과를 스스로 검증하고 다시 꺼내 쓸 수 있는 지식으로 남기도록 돕는 AI 학습·검증 플랫폼입니다.
-
-- CREATE · VERIFY · ARCHIVE
-- Knowledge / Lecture / AI Update / Practice / Books 5개 영역
-- 쉽게 이해 → 직접 해보기 → 다시 설명 → 함께 축적하는 4단계 학습 흐름
-- Next.js · TypeScript · Sanity · Tailwind CSS
-
-[Repository](https://github.com/Aprasaks/dechive-site) ·
-[Live](https://dechive.dev)
-
----
-
-### 04 · Dechive Stock Scalping Lab
-
-AI에게 실제 돈을 맡기기 전에 국내주식 단기 판단이 데이터와 로그로 반복 검증 가능한지 확인하는 실험 프로젝트입니다.
-
-- KIS read-only 시장 데이터
-- Paper Trading / Decision Journal / Risk Harness
-- 판단 이후 가격 결과 추적
-- live trial: watch run 30회 · price snapshot 150건 · watch event 150건 · error 0회
-- **실제 주문 0건**
-
-Private repository · Paper / verification only
-
----
-
-## What I Work On
-
-- AI 활용 교육과 실습 구조
-- 서비스 기획과 MVP 범위 정의
-- 업무 흐름 분석과 자동화
-- 웹 서비스와 데이터 구조
-- AI 결과 검증과 안전장치 설계
-
-## Stack
-
-`TypeScript` · `Next.js` · `React` · `Python` · `PostgreSQL` · `Supabase` · `Sanity` · `Playwright`
-
-## Connect
-
-[Studio](https://studio.dechive.dev) ·
-[Resume](https://studio.dechive.dev/resume) ·
-[Dechive](https://dechive.dev) ·
-[Email](mailto:heavenis0113@gmail.com)
+<p align="center"><sub>Every record here was made by AI and checked by a human.</sub></p>

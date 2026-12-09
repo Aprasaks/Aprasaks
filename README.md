@@ -1,10 +1,3 @@
-<!-- ROOM:START -->
-<p align="center">
-  <img src="./assets/room/night.webp" width="100%" alt="Night in EIDIS's room. The day's verified records are put away." />
-</p>
-<p align="center"><sub><code>KST · NIGHT</code> · Night in EIDIS's room. The day's verified records are put away.</sub></p>
-<!-- ROOM:END -->
-
 <h1 align="center">Demian</h1>
 
 <p align="center">

@@ -5,7 +5,7 @@
 <h1 align="left">Demian · 윤강혁</h1>
 
 <p align="left">
-  AI 활용 교육, 서비스 기획, 웹·자동화 프로젝트를 직접 만들고 검증합니다.
+  I design the systems work runs on, and put AI to work inside them.
 </p>
 
 > **AI creates answers. Humans verify them.**

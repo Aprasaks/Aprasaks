@@ -1,8 +1,8 @@
 <!-- ROOM:START -->
 <p align="center">
-  <img src="./assets/room/night.webp" width="100%" alt="Night in EIDIS's room. The day's verified records are put away." />
+  <img src="./assets/room/sunset.webp" width="100%" alt="Sunset in EIDIS's room. Today's records are being checked." />
 </p>
-<p align="center"><sub><code>KST · NIGHT</code> · Night in EIDIS's room. The day's verified records are put away.</sub></p>
+<p align="center"><sub><code>KST · SUNSET</code> · Sunset in EIDIS's room. Today's records are being checked.</sub></p>
 <!-- ROOM:END -->
 
 <h1 align="center">Demian · 윤강혁</h1>

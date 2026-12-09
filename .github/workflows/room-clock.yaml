@@ -5,6 +5,11 @@ on:
     # every hour at :07 (GitHub may start scheduled runs a few minutes late)
     - cron: "7 * * * *"
   workflow_dispatch:
+    inputs:
+      room:
+        description: "Force a room (day / sunset / night). Empty = follow Korean time"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -20,6 +25,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Pick the room for the current time in Korea
+        env:
+          ROOM: ${{ github.event.inputs.room }}
         run: python3 scripts/room_clock.py
       - name: Commit if the room changed
         run: |

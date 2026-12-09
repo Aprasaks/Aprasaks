@@ -5,6 +5,7 @@ the three room animations in assets/room/ stay as they are.
 """
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+import os
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,6 +32,10 @@ def current(now: datetime):
 def main():
     now = datetime.now(KST)
     _, name, caption = current(now)
+    forced = os.getenv("ROOM", "").strip()  # manual run can pick a room
+    for _, n, c in PERIODS:
+        if n == forced:
+            name, caption = n, c
     block = (
         "<!-- ROOM:START -->\n"
         '<p align="center">\n'
